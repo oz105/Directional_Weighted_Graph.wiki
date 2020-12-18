@@ -17,4 +17,6 @@ That class allow you to make things in your graph .
 10. nodeSize - this method will return the number of the vertices in the graph .
 11. edgeSize - this method will return the number of the edges in the graph .
 12. getMC - this method will return the number of the changes in the graph .
-13. equals - we need to give this method a weighted_graph and it will return true if this graph and the graph we gave is the same . 
+13. equals - we need to give this method a weighted_graph and it will return true if this graph and the graph we gave is the same .
+
+![] (https://ibb.co/GsFwbhQ)![](https://ibb.co/GsFwbhQ) 
