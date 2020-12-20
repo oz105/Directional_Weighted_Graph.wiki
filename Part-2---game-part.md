@@ -52,7 +52,9 @@ the time that left.
 
 
 
-there is the Results table 
+there is the Results table :
+
+
 
 
 ![](https://github.com/oz105/Directional_Weighted_Graph/blob/master/Wiki%20Images/grads.png)
