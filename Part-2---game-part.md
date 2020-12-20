@@ -20,7 +20,7 @@ As we said in the Home page this game include agents and pokemones the main purp
 
 The oppening window look like this you need to enter your ID and the level you want and then click on start and the game will start to run.
 In the ID you should enter 207935214
-and in the level enter the level num
+and in the level enter the level number
 
 ![](https://github.com/oz105/Directional_Weighted_Graph/blob/master/Wiki%20Images/Opennig%20window%20to%20game%20.png)
 
