@@ -18,3 +18,8 @@ and run this commend java -jar Ex2.jar
 after that commend do space and than the ID number "207935214"
 space again and than the level number
 enter and the game will run.
+
+
+it should be look like this:
+
+![](https://github.com/oz105/Directional_Weighted_Graph/blob/master/Wiki%20Images/game%20window.png)
